@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 460" fill="none">
+  <defs>
+    <pattern id="pg" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#e4eef9" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="460" height="460" fill="#fbfdff"/>
+  <rect width="460" height="460" fill="url(#pg)"/>
+  <rect x="26" y="26" width="408" height="408" rx="8" stroke="#b9cfe8" stroke-width="2" stroke-dasharray="8 6"/>
+
+  <!-- Hand-drawn portrait frame placeholder -->
+  <circle cx="230" cy="178" r="56" fill="#fff7b3" stroke="#1c4475" stroke-width="2.6"/>
+  <path d="M128 336 C 138 274, 178 248, 230 248 C 282 248, 322 274, 332 336" fill="#e6f1fc" stroke="#1c4475" stroke-width="2.6" stroke-linecap="round"/>
+
+  <rect x="122" y="362" width="216" height="34" rx="6" fill="#ffffff" stroke="#cf372b" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <text x="230" y="384" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700" fill="#cf372b">PHOTO PLACEHOLDER</text>
+</svg>
