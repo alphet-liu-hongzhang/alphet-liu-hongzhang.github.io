@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <pattern id="d2" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1.2" fill="#bfd4ea"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="#fffefb"/>
+  <rect width="640" height="360" fill="url(#d2)"/>
+
+  <rect x="44" y="32" width="248" height="28" rx="4" fill="#ffd6e7"/>
+  <text x="52" y="51" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700" fill="#1c4475">FIG 02 · FOUNDATION AGENTS MAP</text>
+
+  <!-- Spokes -->
+  <path d="M320 192 L 154 128" stroke="#1c4475" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M320 192 L 486 128" stroke="#1c4475" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M320 192 L 154 272" stroke="#1c4475" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M320 192 L 486 272" stroke="#1c4475" stroke-width="2" stroke-dasharray="5 4"/>
+
+  <!-- Center core -->
+  <ellipse cx="320" cy="192" rx="88" ry="44" fill="#fff7b3" stroke="#cf372b" stroke-width="2.4"/>
+  <text x="320" y="187" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#1c2635">Foundation</text>
+  <text x="320" y="208" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#1c2635">Agent Core</text>
+
+  <!-- Outer pillar boxes -->
+  <rect x="64" y="96" width="146" height="52" rx="8" fill="#ffffff" stroke="#1c4475" stroke-width="2"/>
+  <text x="137" y="127" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700" fill="#1c4475">Memory &amp; RAG</text>
+
+  <rect x="430" y="96" width="146" height="52" rx="8" fill="#ffffff" stroke="#1c4475" stroke-width="2"/>
+  <text x="503" y="127" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700" fill="#1c4475">Reasoning</text>
+
+  <rect x="64" y="246" width="146" height="52" rx="8" fill="#ffffff" stroke="#1c4475" stroke-width="2"/>
+  <text x="137" y="277" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700" fill="#1c4475">Tool Use</text>
+
+  <rect x="430" y="246" width="146" height="52" rx="8" fill="#ffffff" stroke="#1c4475" stroke-width="2"/>
+  <text x="503" y="277" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700" fill="#1c4475">World Action</text>
+
+  <text x="320" y="330" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="14" fill="#607085">Papers · Open Repos · Curated Reading List</text>
+</svg>

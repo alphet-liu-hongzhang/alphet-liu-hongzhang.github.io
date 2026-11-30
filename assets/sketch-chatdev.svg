@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <pattern id="g1" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#dce9f8" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="#fbfdff"/>
+  <rect width="640" height="360" fill="url(#g1)"/>
+
+  <!-- Highlight accent behind title -->
+  <rect x="44" y="34" width="222" height="28" rx="4" fill="#fff099"/>
+  <text x="52" y="54" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700" fill="#1c4475">FIG 01 · MULTI-AGENT WORKFLOW</text>
+
+  <!-- Agent nodes -->
+  <rect x="52" y="114" width="118" height="68" rx="8" fill="#ffffff" stroke="#1c4475" stroke-width="2.2"/>
+  <rect x="52" y="114" width="118" height="20" rx="6" fill="#e6f1fc"/>
+  <text x="111" y="128" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#1c4475">DESIGN</text>
+  <text x="111" y="156" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#1c2635">CEO / CTO</text>
+
+  <rect x="260" y="114" width="124" height="68" rx="8" fill="#ffffff" stroke="#1c4475" stroke-width="2.2"/>
+  <rect x="260" y="114" width="124" height="20" rx="6" fill="#fff3c4"/>
+  <text x="322" y="128" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#1c4475">CODING</text>
+  <text x="322" y="156" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#1c2635">Programmer</text>
+
+  <rect x="472" y="114" width="118" height="68" rx="8" fill="#ffffff" stroke="#1c4475" stroke-width="2.2"/>
+  <rect x="472" y="114" width="118" height="20" rx="6" fill="#daf2e3"/>
+  <text x="531" y="128" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#1c4475">REVIEW</text>
+  <text x="531" y="156" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#1c2635">Tester / QA</text>
+
+  <!-- Connecting arrows -->
+  <path d="M174 148 C 204 146, 226 150, 254 148" stroke="#1c4475" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M245 141 L 256 148 L 245 155" stroke="#1c4475" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M388 148 C 418 146, 438 150, 466 148" stroke="#1c4475" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M457 141 L 468 148 L 457 155" stroke="#1c4475" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Feedback arc -->
+  <path d="M530 188 C 510 256, 360 264, 322 192" stroke="#cf372b" stroke-width="2" stroke-dasharray="6 5" stroke-linecap="round"/>
+  <path d="M315 202 L 322 190 L 331 199" stroke="#cf372b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="436" y="264" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="14" fill="#cf372b">iterative chat-chain review</text>
+
+  <!-- Bottom ship badge -->
+  <rect x="52" y="274" width="230" height="44" rx="6" fill="#fffdf6" stroke="#b9d0e8" stroke-width="1.6" stroke-dasharray="4 4"/>
+  <text x="70" y="301" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#3b4a5e">ChatDev 2.0 · OpenBMB</text>
+</svg>
