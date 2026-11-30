@@ -1020,9 +1020,9 @@ section {
   position: relative;
   border: 2px dashed rgba(28, 68, 117, 0.35);
   border-radius: 4px;
-  padding: 1.25rem 1.4rem;
+  padding: 1.15rem 1.4rem;
   background: #ffffff;
-  margin-top: var(--rule);
+  margin-top: calc(var(--rule) * 0.75);
 }
 
 .coupon .scissors {
@@ -1037,10 +1037,83 @@ section {
 }
 
 .coupon p {
-  margin: 0.45rem 0 0;
-  font-size: 0.98rem;
+  margin: 0.3rem 0 0;
+  font-size: 0.96rem;
   color: var(--ink-soft);
-  line-height: 1.65;
+  line-height: 1.6;
+}
+
+.quote-note {
+  border-left: 3px solid var(--pen-red);
+  padding: 0.35rem 1rem;
+  margin: 0 0 var(--rule);
+  background: rgba(255, 247, 179, 0.32);
+  font-family: var(--font-note);
+  font-size: 1.02rem;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+
+.sub-cards {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  margin-top: calc(var(--rule) * 1.1);
+}
+
+.compact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.compact-list li {
+  padding: 0.45rem 0;
+  border-bottom: 1px dotted rgba(96, 112, 133, 0.38);
+  font-size: 0.96rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
+.compact-list li:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.compact-list strong {
+  color: var(--ink-heading);
+}
+
+.compact-list .sub-meta {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--muted);
+  margin-top: 0.1rem;
+}
+
+.cite-pill {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--ink-heading);
+  background: #edf4fd;
+  border: 1px solid rgba(28, 68, 117, 0.22);
+  border-radius: 999px;
+  padding: 0.02rem 0.5rem;
+  margin-left: 0.35rem;
+  vertical-align: middle;
+}
+
+.pub-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-left: 0.35rem;
+  font-family: var(--font-note);
+  font-size: 0.96rem;
+  font-weight: 700;
 }
 
 /* ---------- experience timeline ---------- */
@@ -1244,12 +1317,13 @@ section {
 .log .date {
   position: absolute;
   right: calc(100% + 2.25rem);
-  top: 0;
+  top: 0.15rem;
+  width: calc(var(--margin-w) - var(--holes-w) - 2.5rem);
+  text-align: right;
   font-family: var(--font-note);
-  font-size: 1.02rem;
+  font-size: 1rem;
   color: var(--pen-red);
-  white-space: nowrap;
-  line-height: var(--rule);
+  line-height: 1.35;
 }
 
 .log .pub-title {
@@ -1294,7 +1368,7 @@ section {
   box-shadow: 1px 2px 3px rgba(28, 52, 84, 0.25);
 }
 
-.pin-note strong {
+.pin-note > strong:first-child {
   display: block;
   font-family: var(--font-hand);
   font-size: 1.6rem;
