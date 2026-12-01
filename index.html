@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Draft — Personal Homepage Placeholder</title>
   <meta name="description" content="Draft personal homepage layout with placeholder content.">
+  <meta name="theme-color" content="#ecf2fa">
   <meta property="og:title" content="Draft — Personal Homepage Placeholder">
   <meta property="og:description" content="Draft personal homepage layout with placeholder content.">
   <meta property="og:type" content="website">
@@ -20,21 +21,21 @@
 
   <div class="desk">
     <div class="notebook">
-      <!-- Single-page color-coded index tabs matching section stickers -->
+      <!-- Sticky color-coded index tabs; the current section is highlighted with CSS only -->
       <nav class="tabs" aria-label="Sections">
-        <a class="tab-blue" href="#top" aria-current="page"><span class="tab-dot" aria-hidden="true"></span>Overview</a>
+        <a class="tab-home" href="#top"><span class="tab-dot" aria-hidden="true"></span>Home</a>
         <a class="tab-green" href="#about"><span class="tab-dot" aria-hidden="true"></span>About</a>
         <a class="tab-amber" href="#experience"><span class="tab-dot" aria-hidden="true"></span>Timeline</a>
         <a class="tab-blue" href="#projects"><span class="tab-dot" aria-hidden="true"></span>Projects</a>
         <a class="tab-lavender" href="#publications"><span class="tab-dot" aria-hidden="true"></span>Papers</a>
-        <a class="tab-green" href="#contact"><span class="tab-dot" aria-hidden="true"></span>Contact</a>
+        <a class="tab-coral" href="#contact"><span class="tab-dot" aria-hidden="true"></span>Contact</a>
       </nav>
 
-      <div class="sheet" id="top">
+      <div class="sheet">
         <div class="holes" aria-hidden="true"></div>
 
         <!-- Notebook Masthead -->
-        <header class="masthead">
+        <header class="masthead" id="top">
           <a class="brand" href="#top" aria-label="Draft notebook, top">
             <img class="brand-mark" src="assets/monogram-hl.svg" alt="" width="48" height="48">
             <span class="brand-words">
@@ -51,7 +52,7 @@
         <main id="main">
           <!-- Hero -->
           <section class="hero" aria-labelledby="hero-title">
-            <div>
+            <div class="hero-copy">
               <p class="eyebrow">Draft · Work in Progress · Placeholder Content</p>
               <h1 id="hero-title" class="title-xl">
                 <span class="hl"><span class="scribble">Draft<img class="scribble-mark" src="assets/scribble-underline.svg" alt=""></span></span>
@@ -81,8 +82,10 @@
               <div class="actions">
                 <a class="btn-stamp" href="#contact">Primary Link (Placeholder)</a>
                 <a class="btn-pen" href="#contact">Secondary Link</a>
-                <a class="btn-pencil" href="#contact">Link 3 →</a>
-                <a class="btn-pencil" href="#contact">Link 4 →</a>
+                <span class="actions-more">
+                  <a class="btn-pencil" href="#contact">Link 3 →</a>
+                  <a class="btn-pencil" href="#contact">Link 4 →</a>
+                </span>
               </div>
             </div>
 
@@ -99,17 +102,13 @@
             </div>
           </section>
 
-          <!-- Plush Stationery Sticker Guide Bar -->
-          <div class="squad-bar" aria-label="Section sticker guide">
+          <!-- Sticker guide: one buddy per color-coded section, in page order -->
+          <nav class="squad-bar" aria-label="Section sticker guide">
             <div class="squad-label">
               <strong>Notebook Sticker Guide</strong>
-              <span>4 color-coded sections · click to jump</span>
+              <span>4 color-coded sections · jump in</span>
             </div>
             <div class="squad-cast">
-              <a class="squad-item sq-blue" href="#projects">
-                <img src="assets/char-eraser.svg" alt="" width="48" height="48">
-                <span>Projects</span>
-              </a>
               <a class="squad-item sq-green" href="#about">
                 <img src="assets/char-pencil.svg" alt="" width="48" height="48">
                 <span>About</span>
@@ -118,18 +117,22 @@
                 <img src="assets/char-sticky.svg" alt="" width="48" height="48">
                 <span>Timeline</span>
               </a>
+              <a class="squad-item sq-blue" href="#projects">
+                <img src="assets/char-eraser.svg" alt="" width="48" height="48">
+                <span>Projects</span>
+              </a>
               <a class="squad-item sq-lavender" href="#publications">
                 <img src="assets/char-clip.svg" alt="" width="48" height="48">
                 <span>Papers</span>
               </a>
             </div>
-          </div>
+          </nav>
 
           <!-- Sticky Notes Highlights -->
           <section aria-labelledby="highlights-title">
             <div class="coffee" aria-hidden="true"></div>
             <div class="sec-head">
-              <span class="margin-mark">start here · 3 placeholders</span>
+              <span class="margin-mark" aria-hidden="true">start here · 3 placeholders</span>
               <div class="sec-head-main">
                 <img class="sticker-sm" src="assets/char-sticky.svg" alt="" width="72" height="72">
                 <div>
@@ -162,7 +165,7 @@
           <!-- About & Focus (Clover Green coded) -->
           <section id="about" aria-labelledby="about-title">
             <div class="sec-head">
-              <span class="margin-mark">about me</span>
+              <span class="margin-mark" aria-hidden="true">about me</span>
               <div class="sec-head-main">
                 <img class="sticker-sm" src="assets/char-pencil.svg" alt="" width="72" height="72">
                 <div>
@@ -215,7 +218,7 @@
           <!-- Experience Timeline (Marigold coded) -->
           <section id="experience" aria-labelledby="exp-title">
             <div class="sec-head">
-              <span class="margin-mark">timeline</span>
+              <span class="margin-mark" aria-hidden="true">timeline</span>
               <div class="sec-head-main">
                 <img class="sticker-sm" src="assets/char-sticky.svg" alt="" width="72" height="72">
                 <div>
@@ -234,7 +237,7 @@
             </ul>
 
             <ol class="timeline">
-              <li>
+              <li class="is-current">
                 <span class="period">YYYY – Now</span>
                 <h3>[Placeholder] Organization 01 — Role Title</h3>
                 <p><span class="placeholder-tag">Placeholder</span> Add location, team name, and a short summary of your work.</p>
@@ -260,7 +263,7 @@
           <!-- Projects Grid (Cobalt Blue coded) -->
           <section id="projects" aria-labelledby="proj-title">
             <div class="sec-head">
-              <span class="margin-mark">projects</span>
+              <span class="margin-mark" aria-hidden="true">projects</span>
               <div class="sec-head-main">
                 <img class="sticker-sm" src="assets/char-eraser.svg" alt="" width="72" height="72">
                 <div>
@@ -275,13 +278,13 @@
             <div class="grid grid-2">
               <article class="index-card card-post">
                 <div class="thumb taped tape-blue">
-                  <img src="assets/card-placeholder-blue.svg" alt="Placeholder diagram for Project 01" width="640" height="360">
+                  <img src="assets/card-placeholder-blue.svg" alt="Placeholder diagram for Project 01" width="640" height="360" loading="lazy" decoding="async">
                 </div>
                 <div class="meta">
                   <span>Placeholder · Tag</span>
                   <span class="stars">★ 00</span>
                 </div>
-                <h3><a href="#projects">[Placeholder] Project Title 01</a></h3>
+                <h3><a class="card-link" href="#projects">[Placeholder] Project Title 01</a></h3>
                 <p>Short one- or two-line summary of what this project does and why it matters.</p>
                 <div class="card-actions">
                   <a href="#projects">Repo Link →</a>
@@ -291,13 +294,13 @@
 
               <article class="index-card card-post">
                 <div class="thumb taped tape-green">
-                  <img src="assets/card-placeholder-green.svg" alt="Placeholder diagram for Project 02" width="640" height="360">
+                  <img src="assets/card-placeholder-green.svg" alt="Placeholder diagram for Project 02" width="640" height="360" loading="lazy" decoding="async">
                 </div>
                 <div class="meta">
                   <span>Placeholder · Tag</span>
                   <span class="stars">★ 00</span>
                 </div>
-                <h3><a href="#projects">[Placeholder] Project Title 02</a></h3>
+                <h3><a class="card-link" href="#projects">[Placeholder] Project Title 02</a></h3>
                 <p>Short one- or two-line summary of what this project does and why it matters.</p>
                 <div class="card-actions">
                   <a href="#projects">Repo Link →</a>
@@ -306,13 +309,13 @@
 
               <article class="index-card card-post">
                 <div class="thumb taped tape-amber">
-                  <img src="assets/card-placeholder-amber.svg" alt="Placeholder diagram for Project 03" width="640" height="360">
+                  <img src="assets/card-placeholder-amber.svg" alt="Placeholder diagram for Project 03" width="640" height="360" loading="lazy" decoding="async">
                 </div>
                 <div class="meta">
                   <span>Placeholder · Tag</span>
                   <span class="stars">★ 00</span>
                 </div>
-                <h3><a href="#projects">[Placeholder] Project Title 03</a></h3>
+                <h3><a class="card-link" href="#projects">[Placeholder] Project Title 03</a></h3>
                 <p>Short one- or two-line summary of what this project does and why it matters.</p>
                 <div class="card-actions">
                   <a href="#projects">Repo Link →</a>
@@ -321,13 +324,13 @@
 
               <article class="index-card card-post">
                 <div class="thumb taped tape-lavender">
-                  <img src="assets/card-placeholder-lavender.svg" alt="Placeholder diagram for Project 04" width="640" height="360">
+                  <img src="assets/card-placeholder-lavender.svg" alt="Placeholder diagram for Project 04" width="640" height="360" loading="lazy" decoding="async">
                 </div>
                 <div class="meta">
                   <span>Placeholder · Tag</span>
                   <span class="stars">★ 00</span>
                 </div>
-                <h3><a href="#projects">[Placeholder] Project Title 04</a></h3>
+                <h3><a class="card-link" href="#projects">[Placeholder] Project Title 04</a></h3>
                 <p>Short one- or two-line summary of what this project does and why it matters.</p>
                 <div class="card-actions">
                   <a href="#projects">Repo Link →</a>
@@ -345,7 +348,7 @@
           <!-- Selected Publications (Lavender coded) -->
           <section id="publications" aria-labelledby="pub-title">
             <div class="sec-head">
-              <span class="margin-mark">papers &amp; writing</span>
+              <span class="margin-mark" aria-hidden="true">papers &amp; writing</span>
               <div class="sec-head-main">
                 <img class="sticker-sm" src="assets/char-clip.svg" alt="" width="72" height="72">
                 <div>
@@ -382,12 +385,12 @@
             </div>
           </section>
 
-          <!-- Contact & Links -->
+          <!-- Contact & Links (Coral coded) -->
           <section id="contact" aria-labelledby="contact-title">
             <div class="sec-head">
-              <span class="margin-mark">say hi</span>
+              <span class="margin-mark" aria-hidden="true">say hi</span>
               <div>
-                <span class="sec-pill pill-green">05 · Contact</span>
+                <span class="sec-pill pill-coral">05 · Contact</span>
                 <h2 id="contact-title" class="title-lg">Contact &amp; Links</h2>
                 <p><span class="placeholder-tag">Placeholder</span> Social profiles and contact channels</p>
               </div>
@@ -449,17 +452,17 @@
             <p class="blurb">[Placeholder] Short footer tagline or bio summary.</p>
           </div>
 
-          <div>
+          <nav aria-label="Footer sections">
             <h2>Sections</h2>
             <ul>
-              <li><a href="#top">Overview</a></li>
+              <li><a href="#top">Home</a></li>
               <li><a href="#about">About</a></li>
               <li><a href="#experience">Experience</a></li>
               <li><a href="#projects">Projects</a></li>
               <li><a href="#publications">Publications</a></li>
               <li><a href="#contact">Contact</a></li>
             </ul>
-          </div>
+          </nav>
 
           <div>
             <h2>Links</h2>
@@ -473,7 +476,7 @@
 
           <div class="foot-bottom">
             <span>© 2026 Draft · Placeholder Content</span>
-            <span class="page-no">p. 1</span>
+            <a class="page-no" href="#top" aria-label="Back to top">p. 1 ↑</a>
           </div>
         </footer>
       </div>
