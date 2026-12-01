@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <pattern id="cb3" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#F8E7B8" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="#FFFDF4"/>
+  <rect width="640" height="360" fill="url(#cb3)"/>
+  <!-- Big flat marigold pill -->
+  <rect x="42" y="34" width="244" height="34" rx="17" fill="#FBB42A"/>
+  <text x="164" y="56" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700" fill="#1C2635">FIG 03 · PROJECT PLACEHOLDER</text>
+
+  <!-- Chunky cycle ring -->
+  <circle cx="320" cy="184" r="78" fill="#FFF4CC" stroke="#FBB42A" stroke-width="6" stroke-dasharray="14 10"/>
+  <circle cx="320" cy="184" r="46" fill="#FBB42A"/>
+  <text x="320" y="190" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700" fill="#1C2635">Loop 03</text>
+
+  <circle cx="242" cy="184" r="14" fill="#2B68F6"/>
+  <circle cx="398" cy="184" r="14" fill="#5BB93A"/>
+  <circle cx="320" cy="106" r="14" fill="#926BFF"/>
+
+  <text x="320" y="308" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#7D5A12">Swap with screenshot or diagram</text>
+</svg>

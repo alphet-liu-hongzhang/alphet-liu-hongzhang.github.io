@@ -12,7 +12,7 @@
   <link rel="icon" href="assets/monogram-hl.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=JetBrains+Mono:wght@400;600&family=Kalam:wght@400;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=JetBrains+Mono:wght@400;600&family=Kalam:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body class="paper-ruled">
@@ -20,14 +20,14 @@
 
   <div class="desk">
     <div class="notebook">
-      <!-- Single-page pastel index tabs -->
+      <!-- Single-page color-coded index tabs matching section stickers -->
       <nav class="tabs" aria-label="Sections">
-        <a href="#top" aria-current="page">Overview</a>
-        <a href="#about">About</a>
-        <a href="#experience">Timeline</a>
-        <a href="#projects">Projects</a>
-        <a href="#publications">Papers</a>
-        <a href="#contact">Contact</a>
+        <a class="tab-blue" href="#top" aria-current="page"><span class="tab-dot" aria-hidden="true"></span>Overview</a>
+        <a class="tab-green" href="#about"><span class="tab-dot" aria-hidden="true"></span>About</a>
+        <a class="tab-amber" href="#experience"><span class="tab-dot" aria-hidden="true"></span>Timeline</a>
+        <a class="tab-blue" href="#projects"><span class="tab-dot" aria-hidden="true"></span>Projects</a>
+        <a class="tab-lavender" href="#publications"><span class="tab-dot" aria-hidden="true"></span>Papers</a>
+        <a class="tab-green" href="#contact"><span class="tab-dot" aria-hidden="true"></span>Contact</a>
       </nav>
 
       <div class="sheet" id="top">
@@ -87,54 +87,89 @@
             </div>
 
             <div class="hero-photo-col">
-              <figure class="polaroid photo taped tape-pink">
-                <img src="assets/portrait-placeholder.svg" alt="Portrait placeholder frame" width="460" height="460">
+              <figure class="polaroid photo taped tape-blue">
+                <img src="assets/portrait-placeholder-plush.svg" alt="Portrait placeholder frame" width="460" height="460">
+                <img class="sticker-float photo-sticker" src="assets/char-eraser.svg" alt="" width="120" height="120">
                 <figcaption>[Placeholder: Name &amp; Handle]<br>[Placeholder: Short Caption]</figcaption>
               </figure>
               <div class="hero-doodle-note" aria-hidden="true">
                 <img src="assets/doodle-arrow.svg" alt="">
-                <span>draft placeholder note!</span>
+                <span>desk buddies mark each section!</span>
               </div>
             </div>
           </section>
+
+          <!-- Plush Stationery Sticker Guide Bar -->
+          <div class="squad-bar" aria-label="Section sticker guide">
+            <div class="squad-label">
+              <strong>Notebook Sticker Guide</strong>
+              <span>4 color-coded sections · click to jump</span>
+            </div>
+            <div class="squad-cast">
+              <a class="squad-item sq-blue" href="#projects">
+                <img src="assets/char-eraser.svg" alt="" width="48" height="48">
+                <span>Projects</span>
+              </a>
+              <a class="squad-item sq-green" href="#about">
+                <img src="assets/char-pencil.svg" alt="" width="48" height="48">
+                <span>About</span>
+              </a>
+              <a class="squad-item sq-amber" href="#experience">
+                <img src="assets/char-sticky.svg" alt="" width="48" height="48">
+                <span>Timeline</span>
+              </a>
+              <a class="squad-item sq-lavender" href="#publications">
+                <img src="assets/char-clip.svg" alt="" width="48" height="48">
+                <span>Papers</span>
+              </a>
+            </div>
+          </div>
 
           <!-- Sticky Notes Highlights -->
           <section aria-labelledby="highlights-title">
             <div class="coffee" aria-hidden="true"></div>
             <div class="sec-head">
               <span class="margin-mark">start here · 3 placeholders</span>
-              <div>
-                <h2 id="highlights-title" class="title-lg">Pinned Notes</h2>
-                <p><span class="placeholder-tag">Placeholder</span> Three short highlight cards for visitors.</p>
+              <div class="sec-head-main">
+                <img class="sticker-sm" src="assets/char-sticky.svg" alt="" width="72" height="72">
+                <div>
+                  <span class="sec-pill pill-amber">Highlights</span>
+                  <h2 id="highlights-title" class="title-lg">Pinned Notes</h2>
+                  <p><span class="placeholder-tag">Placeholder</span> Three color-blocked highlight cards for visitors.</p>
+                </div>
               </div>
             </div>
 
             <ol class="shelf">
-              <li class="sticky">
+              <li class="sticky sticky-amber">
                 <span class="kind">Note 01 · <span class="placeholder-tag">Placeholder</span></span>
-                <h3>[Placeholder] Highlight Title 1</h3>
+                <h3>[Placeholder] Highlight 01</h3>
                 <p>Replace this sticky note with a brief summary of your current role, focus area, or flagship topic.</p>
               </li>
-              <li class="sticky">
+              <li class="sticky sticky-green">
                 <span class="kind">Note 02 · <span class="placeholder-tag">Placeholder</span></span>
-                <h3>[Placeholder] Highlight Title 2</h3>
+                <h3>[Placeholder] Highlight 02</h3>
                 <p>Replace this sticky note with key open-source work, featured projects, or community contributions.</p>
               </li>
-              <li class="sticky">
+              <li class="sticky sticky-lavender">
                 <span class="kind">Note 03 · <span class="placeholder-tag">Placeholder</span></span>
-                <h3>[Placeholder] Latest News / Update</h3>
+                <h3>[Placeholder] Latest Update</h3>
                 <p>Replace this sticky note with a recent release, talk, paper announcement, or collaboration note.</p>
               </li>
             </ol>
           </section>
 
-          <!-- About & Focus -->
+          <!-- About & Focus (Clover Green coded) -->
           <section id="about" aria-labelledby="about-title">
             <div class="sec-head">
               <span class="margin-mark">about me</span>
-              <div>
-                <h2 id="about-title" class="title-lg">About</h2>
-                <p><span class="placeholder-tag">Placeholder</span> Biography, topics, and checklist</p>
+              <div class="sec-head-main">
+                <img class="sticker-sm" src="assets/char-pencil.svg" alt="" width="72" height="72">
+                <div>
+                  <span class="sec-pill pill-green">01 · About</span>
+                  <h2 id="about-title" class="title-lg">About</h2>
+                  <p><span class="placeholder-tag">Placeholder</span> Biography, topics, and checklist</p>
+                </div>
               </div>
             </div>
 
@@ -142,7 +177,7 @@
               <div>
                 <p>
                   <span class="placeholder-tag">Placeholder</span> Write your short personal bio here — background, current work,
-                  <span class="hl">highlighted theme one</span>, and <span class="hl-pink">highlighted theme two</span>.
+                  <span class="hl-green">highlighted theme one</span>, and <span class="hl-lavender">highlighted theme two</span>.
                   Keep it concise and easy to scan in plain HTML.
                 </p>
 
@@ -163,7 +198,8 @@
                 </div>
               </div>
 
-              <div class="index-card">
+              <div class="index-card checklist-card">
+                <img class="sticker-float checklist-sticker" src="assets/char-pencil.svg" alt="" width="96" height="96">
                 <h3 class="title-md">Focus Checklist</h3>
                 <ul class="checklist">
                   <li class="done"><span class="placeholder-tag">Placeholder</span> Research / engineering topic #1</li>
@@ -176,13 +212,17 @@
             </div>
           </section>
 
-          <!-- Experience Timeline -->
+          <!-- Experience Timeline (Marigold coded) -->
           <section id="experience" aria-labelledby="exp-title">
             <div class="sec-head">
               <span class="margin-mark">timeline</span>
-              <div>
-                <h2 id="exp-title" class="title-lg">Experience &amp; Affiliations</h2>
-                <p><span class="placeholder-tag">Placeholder</span> Career &amp; education timeline</p>
+              <div class="sec-head-main">
+                <img class="sticker-sm" src="assets/char-sticky.svg" alt="" width="72" height="72">
+                <div>
+                  <span class="sec-pill pill-amber">02 · Timeline</span>
+                  <h2 id="exp-title" class="title-lg">Experience &amp; Affiliations</h2>
+                  <p><span class="placeholder-tag">Placeholder</span> Career &amp; education timeline</p>
+                </div>
               </div>
             </div>
 
@@ -217,21 +257,25 @@
             </ol>
           </section>
 
-          <!-- Projects Grid -->
+          <!-- Projects Grid (Cobalt Blue coded) -->
           <section id="projects" aria-labelledby="proj-title">
             <div class="sec-head">
               <span class="margin-mark">projects</span>
-              <div>
-                <h2 id="proj-title" class="title-lg">Notable Projects</h2>
-                <p><span class="placeholder-tag">Placeholder</span> Taped index cards for featured work</p>
+              <div class="sec-head-main">
+                <img class="sticker-sm" src="assets/char-eraser.svg" alt="" width="72" height="72">
+                <div>
+                  <span class="sec-pill pill-blue">03 · Projects</span>
+                  <h2 id="proj-title" class="title-lg">Notable Projects</h2>
+                  <p><span class="placeholder-tag">Placeholder</span> Taped index cards for featured work</p>
+                </div>
               </div>
               <a class="more-link" href="#contact">All projects (Placeholder) →</a>
             </div>
 
             <div class="grid grid-2">
               <article class="index-card card-post">
-                <div class="thumb taped tape-pink">
-                  <img src="assets/sketch-placeholder-01.svg" alt="Placeholder diagram for Project 01" width="640" height="360">
+                <div class="thumb taped tape-blue">
+                  <img src="assets/card-placeholder-blue.svg" alt="Placeholder diagram for Project 01" width="640" height="360">
                 </div>
                 <div class="meta">
                   <span>Placeholder · Tag</span>
@@ -246,8 +290,8 @@
               </article>
 
               <article class="index-card card-post">
-                <div class="thumb taped tape-sage">
-                  <img src="assets/sketch-placeholder-02.svg" alt="Placeholder diagram for Project 02" width="640" height="360">
+                <div class="thumb taped tape-green">
+                  <img src="assets/card-placeholder-green.svg" alt="Placeholder diagram for Project 02" width="640" height="360">
                 </div>
                 <div class="meta">
                   <span>Placeholder · Tag</span>
@@ -261,8 +305,8 @@
               </article>
 
               <article class="index-card card-post">
-                <div class="thumb taped tape-blue">
-                  <img src="assets/sketch-placeholder-03.svg" alt="Placeholder diagram for Project 03" width="640" height="360">
+                <div class="thumb taped tape-amber">
+                  <img src="assets/card-placeholder-amber.svg" alt="Placeholder diagram for Project 03" width="640" height="360">
                 </div>
                 <div class="meta">
                   <span>Placeholder · Tag</span>
@@ -276,8 +320,8 @@
               </article>
 
               <article class="index-card card-post">
-                <div class="thumb taped tape-mustard">
-                  <img src="assets/sketch-placeholder-04.svg" alt="Placeholder diagram for Project 04" width="640" height="360">
+                <div class="thumb taped tape-lavender">
+                  <img src="assets/card-placeholder-lavender.svg" alt="Placeholder diagram for Project 04" width="640" height="360">
                 </div>
                 <div class="meta">
                   <span>Placeholder · Tag</span>
@@ -298,13 +342,17 @@
             </div>
           </section>
 
-          <!-- Selected Publications -->
+          <!-- Selected Publications (Lavender coded) -->
           <section id="publications" aria-labelledby="pub-title">
             <div class="sec-head">
               <span class="margin-mark">papers &amp; writing</span>
-              <div>
-                <h2 id="pub-title" class="title-lg">Selected Publications</h2>
-                <p><span class="placeholder-tag">Placeholder</span> Featured papers, preprints, or essays</p>
+              <div class="sec-head-main">
+                <img class="sticker-sm" src="assets/char-clip.svg" alt="" width="72" height="72">
+                <div>
+                  <span class="sec-pill pill-lavender">04 · Papers</span>
+                  <h2 id="pub-title" class="title-lg">Selected Publications</h2>
+                  <p><span class="placeholder-tag">Placeholder</span> Featured papers, preprints, or essays</p>
+                </div>
               </div>
               <a class="more-link" href="#contact">Full list (Placeholder) →</a>
             </div>
@@ -327,7 +375,8 @@
               </li>
             </ol>
 
-            <div class="pin-note">
+            <div class="clip-note">
+              <img class="sticker-float clip-note-sticker" src="assets/char-clip.svg" alt="" width="96" height="96">
               <strong>Note (Placeholder)</strong>
               Add a short note linking to your Google Scholar, blog, or full publication list here.
             </div>
@@ -338,6 +387,7 @@
             <div class="sec-head">
               <span class="margin-mark">say hi</span>
               <div>
+                <span class="sec-pill pill-green">05 · Contact</span>
                 <h2 id="contact-title" class="title-lg">Contact &amp; Links</h2>
                 <p><span class="placeholder-tag">Placeholder</span> Social profiles and contact channels</p>
               </div>
@@ -376,10 +426,11 @@
                 </ul>
               </div>
 
-              <div class="hello-card taped tape-sage">
+              <div class="hello-card taped tape-amber">
                 <h3>Let's Connect</h3>
                 <p><span class="placeholder-tag">Placeholder</span> Add a short invitation message for research collaborations, talks, or coffee chats.</p>
-                <a class="btn-stamp" href="#contact">Contact (Placeholder) →</a>
+                <a class="btn-marigold" href="#contact">Contact (Placeholder) →</a>
+                <img class="sticker-float hello-sticker" src="assets/char-eraser.svg" alt="" width="84" height="84">
               </div>
             </div>
           </section>

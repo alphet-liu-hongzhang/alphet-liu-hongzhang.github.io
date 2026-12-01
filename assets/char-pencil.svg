@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" fill="none">
+  <defs>
+    <filter id="stickerShadowGreen" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#225712" flood-opacity="0.18"/>
+    </filter>
+    <filter id="plushNoiseGreen" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.92" numOctaves="3" seed="23" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.14 0" in="noise" result="softNoise"/>
+      <feComposite operator="in" in="softNoise" in2="SourceGraphic"/>
+    </filter>
+    <radialGradient id="cloverPlush" cx="35%" cy="38%" r="74%">
+      <stop offset="0%" stop-color="#89D862"/>
+      <stop offset="50%" stop-color="#5BB93A"/>
+      <stop offset="100%" stop-color="#3C8D21"/>
+    </radialGradient>
+    <linearGradient id="woodTip" x1="25%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FFE9BA"/>
+      <stop offset="100%" stop-color="#F2C677"/>
+    </linearGradient>
+    <radialGradient id="coralShoe" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FF9EB5"/>
+      <stop offset="100%" stop-color="#EC6A8B"/>
+    </radialGradient>
+    <clipPath id="pencilClip">
+      <path d="M110 20 C 118 20, 152 68, 166 96 C 170 104, 170 112, 170 124 L 170 156 C 170 174, 156 184, 138 184 L 82 184 C 64 184, 50 174, 50 156 L 50 124 C 50 112, 50 104, 54 96 C 68 68, 102 20, 110 20 Z"/>
+    </clipPath>
+  </defs>
+
+  <g filter="url(#stickerShadowGreen)" transform="rotate(3 110 110)">
+    <!-- Die-cut white sticker backing -->
+    <g stroke="#FFFFFF" stroke-width="18" stroke-linejoin="round" stroke-linecap="round">
+      <ellipse cx="86" cy="188" rx="18" ry="12" fill="#FFFFFF"/>
+      <ellipse cx="134" cy="188" rx="18" ry="12" fill="#FFFFFF"/>
+      <path d="M110 20 C 118 20, 152 68, 166 96 C 170 104, 170 112, 170 124 L 170 156 C 170 174, 156 184, 138 184 L 82 184 C 64 184, 50 174, 50 156 L 50 124 C 50 112, 50 104, 54 96 C 68 68, 102 20, 110 20 Z" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Stubby coral eraser feet -->
+    <ellipse cx="86" cy="188" rx="18" ry="12" fill="url(#coralShoe)"/>
+    <ellipse cx="134" cy="188" rx="18" ry="12" fill="url(#coralShoe)"/>
+
+    <!-- Plump sharpened pencil silhouette -->
+    <path d="M110 20 C 118 20, 152 68, 166 96 C 170 104, 170 112, 170 124 L 170 156 C 170 174, 156 184, 138 184 L 82 184 C 64 184, 50 174, 50 156 L 50 124 C 50 112, 50 104, 54 96 C 68 68, 102 20, 110 20 Z" fill="url(#cloverPlush)"/>
+
+    <g clip-path="url(#pencilClip)">
+      <!-- Warm wooden cone top -->
+      <path d="M44 96 Q 68 78 90 92 Q 110 78 130 92 Q 152 78 176 96 L 176 14 L 44 14 Z" fill="url(#woodTip)"/>
+      <!-- Cute charcoal graphite tip -->
+      <path d="M90 48 Q 110 56 130 48 L 122 16 L 98 16 Z" fill="#232D3F"/>
+      <!-- Soft green barrel vertical ridge sheen -->
+      <rect x="64" y="92" width="22" height="92" rx="10" fill="#9EE67A" opacity="0.28"/>
+      <!-- Plush felt noise -->
+      <rect x="44" y="18" width="132" height="170" fill="#FFFFFF" filter="url(#plushNoiseGreen)"/>
+    </g>
+
+    <!-- Minimal expressive face (white oval eyes + playful determined brows) -->
+    <g>
+      <ellipse cx="93" cy="130" rx="11.5" ry="15.5" fill="#FFFFFF"/>
+      <ellipse cx="127" cy="130" rx="11.5" ry="15.5" fill="#FFFFFF"/>
+      <ellipse cx="95" cy="132" rx="6" ry="8.5" fill="#161D2C"/>
+      <ellipse cx="125" cy="132" rx="6" ry="8.5" fill="#161D2C"/>
+      <circle cx="92.5" cy="128" r="2.2" fill="#FFFFFF"/>
+      <circle cx="122.5" cy="128" r="2.2" fill="#FFFFFF"/>
+      <!-- Cute focused brows -->
+      <path d="M81 111 L 103 116" stroke="#225712" stroke-width="4" stroke-linecap="round"/>
+      <path d="M139 111 L 117 116" stroke="#225712" stroke-width="4" stroke-linecap="round"/>
+      <!-- Small smile -->
+      <path d="M105 154 Q 110 158 115 154" stroke="#225712" stroke-width="3.2" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

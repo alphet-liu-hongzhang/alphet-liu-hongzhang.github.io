@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" fill="none">
+  <defs>
+    <filter id="stickerShadowBlue" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#19346B" flood-opacity="0.18"/>
+    </filter>
+    <filter id="plushNoiseBlue" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="11" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.14 0" in="noise" result="softNoise"/>
+      <feComposite operator="in" in="softNoise" in2="SourceGraphic"/>
+    </filter>
+    <radialGradient id="cobaltPlush" cx="34%" cy="22%" r="78%">
+      <stop offset="0%" stop-color="#5B95FF"/>
+      <stop offset="48%" stop-color="#2B68F6"/>
+      <stop offset="100%" stop-color="#1847C4"/>
+    </radialGradient>
+    <linearGradient id="sleeveGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#EAF2FF"/>
+      <stop offset="100%" stop-color="#D4E4FF"/>
+    </linearGradient>
+    <radialGradient id="shoeAmber" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFD86B"/>
+      <stop offset="100%" stop-color="#F2A41E"/>
+    </radialGradient>
+    <clipPath id="eraserClip">
+      <rect x="44" y="28" width="132" height="148" rx="34"/>
+    </clipPath>
+  </defs>
+
+  <g filter="url(#stickerShadowBlue)" transform="rotate(-3 110 110)">
+    <!-- Die-cut white sticker backing -->
+    <g stroke="#FFFFFF" stroke-width="18" stroke-linejoin="round" stroke-linecap="round">
+      <ellipse cx="82" cy="184" rx="20" ry="14" fill="#FFFFFF"/>
+      <ellipse cx="138" cy="184" rx="20" ry="14" fill="#FFFFFF"/>
+      <rect x="44" y="28" width="132" height="148" rx="34" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Stubby plush shoes -->
+    <ellipse cx="82" cy="184" rx="20" ry="14" fill="url(#shoeAmber)"/>
+    <ellipse cx="138" cy="184" rx="20" ry="14" fill="url(#shoeAmber)"/>
+    <ellipse cx="78" cy="179" rx="6" ry="3" fill="#FFF3C4" opacity="0.7"/>
+    <ellipse cx="134" cy="179" rx="6" ry="3" fill="#FFF3C4" opacity="0.7"/>
+
+    <!-- Plush cobalt eraser body -->
+    <rect x="44" y="28" width="132" height="148" rx="34" fill="url(#cobaltPlush)"/>
+
+    <!-- Clipped inner details: soft paper sleeve + plush felt grain -->
+    <g clip-path="url(#eraserClip)">
+      <!-- Top plush rim glow -->
+      <ellipse cx="96" cy="34" rx="56" ry="14" fill="#88B6FF" opacity="0.45"/>
+      <!-- Crisp tilted stationery paper sleeve wrapping bottom half -->
+      <path d="M36 116 C 84 122, 136 122, 184 116 L 184 184 L 36 184 Z" fill="url(#sleeveGrad)"/>
+      <path d="M40 124 C 86 130, 134 130, 180 124" stroke="#2B68F6" stroke-width="4" stroke-linecap="round" opacity="0.32"/>
+      <path d="M58 148 H162" stroke="#9BB9F5" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+      <!-- Soft felt noise overlay -->
+      <rect x="44" y="28" width="132" height="148" rx="34" fill="#FFFFFF" filter="url(#plushNoiseBlue)"/>
+    </g>
+
+    <!-- Minimal expressive face (white oval eyes + cool calm lids) -->
+    <g>
+      <ellipse cx="93" cy="77" rx="12" ry="16" fill="#FFFFFF"/>
+      <ellipse cx="127" cy="77" rx="12" ry="16" fill="#FFFFFF"/>
+      <ellipse cx="96" cy="80" rx="6.2" ry="9" fill="#161D2C"/>
+      <ellipse cx="130" cy="80" rx="6.2" ry="9" fill="#161D2C"/>
+      <circle cx="93.5" cy="75.5" r="2.2" fill="#FFFFFF"/>
+      <circle cx="127.5" cy="75.5" r="2.2" fill="#FFFFFF"/>
+      <!-- Calm flat top eyelids -->
+      <path d="M78 65 Q 93 68 107 65 L 107 58 L 78 58 Z" fill="#2B68F6"/>
+      <path d="M113 65 Q 127 68 142 65 L 142 58 L 113 58 Z" fill="#2B68F6"/>
+      <!-- Tiny soft smile -->
+      <path d="M106 101 Q 112 105 118 101" stroke="#13338F" stroke-width="3.2" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

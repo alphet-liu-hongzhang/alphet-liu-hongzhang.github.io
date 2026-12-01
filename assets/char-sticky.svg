@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" fill="none">
+  <defs>
+    <filter id="stickerShadowAmber" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#8A5200" flood-opacity="0.18"/>
+    </filter>
+    <filter id="plushNoiseAmber" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="37" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.14 0" in="noise" result="softNoise"/>
+      <feComposite operator="in" in="softNoise" in2="SourceGraphic"/>
+    </filter>
+    <radialGradient id="marigoldPlush" cx="32%" cy="24%" r="80%">
+      <stop offset="0%" stop-color="#FFE17D"/>
+      <stop offset="50%" stop-color="#FBB42A"/>
+      <stop offset="100%" stop-color="#E08B12"/>
+    </radialGradient>
+    <linearGradient id="foldGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF5CC"/>
+      <stop offset="100%" stop-color="#F7C95B"/>
+    </linearGradient>
+    <radialGradient id="footAmber" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#F7A727"/>
+      <stop offset="100%" stop-color="#C96D08"/>
+    </radialGradient>
+    <clipPath id="stickyClip">
+      <path d="M62 34 L 136 34 C 142 34, 147 37, 152 42 L 176 66 C 181 71, 184 76, 184 82 L 184 150 C 184 168, 170 180, 152 180 L 62 180 C 44 180, 34 168, 34 150 L 34 62 C 34 44, 44 34, 62 34 Z"/>
+    </clipPath>
+  </defs>
+
+  <g filter="url(#stickerShadowAmber)" transform="rotate(-4 110 110)">
+    <!-- Die-cut white sticker backing -->
+    <g stroke="#FFFFFF" stroke-width="18" stroke-linejoin="round" stroke-linecap="round">
+      <ellipse cx="82" cy="186" rx="18" ry="12" fill="#FFFFFF"/>
+      <ellipse cx="136" cy="186" rx="18" ry="12" fill="#FFFFFF"/>
+      <path d="M62 34 L 136 34 C 142 34, 147 37, 152 42 L 176 66 C 181 71, 184 76, 184 82 L 184 150 C 184 168, 170 180, 152 180 L 62 180 C 44 180, 34 168, 34 150 L 34 62 C 34 44, 44 34, 62 34 Z" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Little plush feet -->
+    <ellipse cx="82" cy="186" rx="18" ry="12" fill="url(#footAmber)"/>
+    <ellipse cx="136" cy="186" rx="18" ry="12" fill="url(#footAmber)"/>
+
+    <!-- Cushiony folded sticky-note body -->
+    <path d="M62 34 L 136 34 C 142 34, 147 37, 152 42 L 176 66 C 181 71, 184 76, 184 82 L 184 150 C 184 168, 170 180, 152 180 L 62 180 C 44 180, 34 168, 34 150 L 34 62 C 34 44, 44 34, 62 34 Z" fill="url(#marigoldPlush)"/>
+
+    <g clip-path="url(#stickyClip)">
+      <!-- Subtle top sticky strip highlight -->
+      <rect x="34" y="34" width="150" height="16" fill="#FFEAA0" opacity="0.55"/>
+      <!-- Soft plush glow -->
+      <ellipse cx="82" cy="56" rx="44" ry="14" fill="#FFF4C2" opacity="0.5"/>
+      <!-- Folded dog-ear corner -->
+      <path d="M136 32 L 136 68 C 136 77, 143 84, 152 84 L 186 84 Z" fill="url(#foldGrad)"/>
+      <path d="M136 68 C 136 77, 143 84, 152 84 L 184 84" stroke="#CF7D0A" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
+      <!-- Plush felt noise -->
+      <rect x="34" y="34" width="152" height="148" fill="#FFFFFF" filter="url(#plushNoiseAmber)"/>
+    </g>
+
+    <!-- Minimal expressive face (wide oval eyes + curious little 'o' mouth) -->
+    <g>
+      <ellipse cx="90" cy="112" rx="12.5" ry="17" fill="#FFFFFF"/>
+      <ellipse cx="126" cy="112" rx="12.5" ry="17" fill="#FFFFFF"/>
+      <ellipse cx="92" cy="113" rx="6.5" ry="9.5" fill="#161D2C"/>
+      <ellipse cx="128" cy="113" rx="6.5" ry="9.5" fill="#161D2C"/>
+      <circle cx="89.5" cy="108" r="2.4" fill="#FFFFFF"/>
+      <circle cx="125.5" cy="108" r="2.4" fill="#FFFFFF"/>
+      <!-- Tiny cheerful blush dots -->
+      <ellipse cx="68" cy="126" rx="6.5" ry="3.8" fill="#E86A33" opacity="0.32"/>
+      <ellipse cx="148" cy="126" rx="6.5" ry="3.8" fill="#E86A33" opacity="0.32"/>
+      <!-- Cute small oval mouth -->
+      <ellipse cx="108" cy="141" rx="5.5" ry="7" fill="#9B4D06"/>
+    </g>
+  </g>
+</svg>

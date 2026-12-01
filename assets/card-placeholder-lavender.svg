@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <pattern id="cb4" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M 26 0 L 0 0 0 26" fill="none" stroke="#E6DDFF" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="#FAF8FF"/>
+  <rect width="640" height="360" fill="url(#cb4)"/>
+  <!-- Big flat lavender pill -->
+  <rect x="42" y="34" width="244" height="34" rx="17" fill="#926BFF"/>
+  <text x="164" y="56" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700" fill="#FFFFFF">FIG 04 · PROJECT PLACEHOLDER</text>
+
+  <!-- Chunky stacked window preview -->
+  <rect x="86" y="100" width="468" height="162" rx="22" fill="#FFFFFF" stroke="#926BFF" stroke-width="3"/>
+  <rect x="86" y="100" width="468" height="38" rx="20" fill="#EBE3FF"/>
+  <circle cx="114" cy="119" r="6" fill="#2B68F6"/>
+  <circle cx="134" cy="119" r="6" fill="#5BB93A"/>
+  <circle cx="154" cy="119" r="6" fill="#FBB42A"/>
+  <rect x="116" y="160" width="180" height="22" rx="11" fill="#926BFF"/>
+  <rect x="116" y="196" width="320" height="14" rx="7" fill="#DED2FF"/>
+  <rect x="116" y="222" width="248" height="14" rx="7" fill="#EBE3FF"/>
+
+  <text x="320" y="308" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#5B449E">Swap with screenshot or diagram</text>
+</svg>

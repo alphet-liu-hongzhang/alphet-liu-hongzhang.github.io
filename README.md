@@ -1,24 +1,18 @@
 # alphet-liu-hongzhang.github.io
 
-Bright daylight paper-notebook personal homepage for **Hongzhang Liu** ([@Alphamasterliu](https://github.com/Alphamasterliu)), hosted on GitHub Pages at <https://alphet-liu-hongzhang.github.io>.
+Bright daylight paper-notebook personal homepage blended with original plush stationery character stickers and saturated flat color blocks, hosted on GitHub Pages at <https://alphet-liu-hongzhang.github.io>.
+
+Currently set to a clean `Draft` template with placeholder content ready to fill in.
 
 ## Structure
 
-Plain HTML and CSS — zero build step, single flat page, and all visual assets stored locally under `assets/`:
+Plain HTML and CSS — zero build step, single flat page, anchor-only index tabs, zero JavaScript, and all visual assets stored locally under `assets/`:
 
-- `index.html` — Single-page notebook layout (Overview, Pinned Sticky Notes, About & Focus Checklist, Experience Timeline, Notable Projects, Selected Publications, Contact & Links). Search for `Placeholder` to fill in email, CV link, bio details, dates, and featured papers.
-- `styles.css` — Bright daylight notebook design system (ruled blue lines, double red margin line, punched holes, pastel index tabs, washi tape, polaroid frame, ruled index cards, sticky notes, push-pin note, scissor-cutout coupon, rubber stamps).
-- `assets/` — Self-contained local visual assets (no external image hotlinks):
-  - `assets/avatar.jpg` — Hongzhang Liu's GitHub avatar
-  - `assets/monogram-hl.svg` — Hand-drawn circular `HL` monogram
-  - `assets/scribble-underline.svg` — Hand-drawn red-pen wavy underline
-  - `assets/circled-accent.svg` — Hand-drawn red-pen circled stat oval
-  - `assets/doodle-arrow.svg` — Hand-drawn curved margin arrow
-  - `assets/paper-fiber.svg` — Subtle daylight paper grain pattern
-  - `assets/coffee-ring.svg` — Delicate warm-latte watermark ring
-  - `assets/sketch-chatdev.svg`, `assets/sketch-foundation-agents.svg`, `assets/sketch-self-evolving.svg`, `assets/sketch-stratlingo.svg` — Hand-drawn notebook diagrams for the four featured projects
+- `index.html` — Single-page layout (`Draft` title, sticker guide bar, Pinned Notes, About & Checklist, Timeline, Notable Projects, Selected Publications, Contact & Links).
+- `styles.css` — Bright daylight paper-notebook system combined with saturated cobalt blue / clover green / marigold / lavender color blocks and chunky rounded display type (`Fredoka`).
+- `assets/` — Original self-contained local assets:
+  - Original plush stationery character stickers: `char-eraser.svg` (cobalt), `char-pencil.svg` (clover), `char-sticky.svg` (marigold), `char-clip.svg` (lavender)
+  - Color-block draft placeholders: `portrait-placeholder-plush.svg`, `card-placeholder-blue.svg`, `card-placeholder-green.svg`, `card-placeholder-amber.svg`, `card-placeholder-lavender.svg`
+  - Notebook paper motifs: `monogram-hl.svg`, `scribble-underline.svg`, `circled-accent.svg`, `doodle-arrow.svg`, `paper-fiber.svg`, `coffee-ring.svg`
+  - Preserved earlier assets: `avatar.jpg`, `portrait-placeholder.svg`, `sketch-*.svg`
 - `.nojekyll` — Serves static files directly on GitHub Pages.
-
-## Local Preview & Deploy
-
-Open `index.html` directly or run `python3 -m http.server 8000`. Commit and push to `main` to publish via GitHub Pages.

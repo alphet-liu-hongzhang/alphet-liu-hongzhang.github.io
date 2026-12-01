@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" fill="none">
+  <defs>
+    <filter id="stickerShadowPurple" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#442199" flood-opacity="0.18"/>
+    </filter>
+    <filter id="plushNoisePurple" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.92" numOctaves="3" seed="53" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.14 0" in="noise" result="softNoise"/>
+      <feComposite operator="in" in="softNoise" in2="SourceGraphic"/>
+    </filter>
+    <radialGradient id="lavenderPlush" cx="35%" cy="30%" r="76%">
+      <stop offset="0%" stop-color="#BEA3FF"/>
+      <stop offset="48%" stop-color="#926BFF"/>
+      <stop offset="100%" stop-color="#663EDB"/>
+    </radialGradient>
+    <radialGradient id="purpleShoe" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#8A63F6"/>
+      <stop offset="100%" stop-color="#532CC4"/>
+    </radialGradient>
+    <clipPath id="clipBodyPath">
+      <path d="M62 84 C 66 70, 78 64, 92 64 L 128 64 C 142 64, 154 70, 158 84 L 178 148 C 183 166, 170 182, 150 182 L 70 182 C 50 182, 37 166, 42 148 Z"/>
+    </clipPath>
+  </defs>
+
+  <g filter="url(#stickerShadowPurple)" transform="rotate(4 110 112)">
+    <!-- Die-cut white sticker backing (including twin binder-clip wire ears!) -->
+    <g stroke="#FFFFFF" stroke-width="18" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M88 68 C 76 36, 76 20, 92 20 C 106 20, 108 38, 103 68" fill="none"/>
+      <path d="M132 68 C 144 36, 144 20, 128 20 C 114 20, 112 38, 117 68" fill="none"/>
+      <ellipse cx="82" cy="188" rx="18" ry="12" fill="#FFFFFF"/>
+      <ellipse cx="138" cy="188" rx="18" ry="12" fill="#FFFFFF"/>
+      <path d="M62 84 C 66 70, 78 64, 92 64 L 128 64 C 142 64, 154 70, 158 84 L 178 148 C 183 166, 170 182, 150 182 L 70 182 C 50 182, 37 166, 42 148 Z" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Twin chrome-sky binder clip loop ears -->
+    <path d="M88 68 C 76 36, 76 20, 92 20 C 106 20, 108 38, 103 68" stroke="#DCE5F7" stroke-width="10" stroke-linecap="round" fill="none"/>
+    <path d="M88 68 C 76 36, 76 20, 92 20 C 106 20, 108 38, 103 68" stroke="#7A8BAE" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M132 68 C 144 36, 144 20, 128 20 C 114 20, 112 38, 117 68" stroke="#DCE5F7" stroke-width="10" stroke-linecap="round" fill="none"/>
+    <path d="M132 68 C 144 36, 144 20, 128 20 C 114 20, 112 38, 117 68" stroke="#7A8BAE" stroke-width="4" stroke-linecap="round" fill="none"/>
+
+    <!-- Stubby purple feet -->
+    <ellipse cx="82" cy="188" rx="18" ry="12" fill="url(#purpleShoe)"/>
+    <ellipse cx="138" cy="188" rx="18" ry="12" fill="url(#purpleShoe)"/>
+
+    <!-- Plump trapezoid binder-clip body -->
+    <path d="M62 84 C 66 70, 78 64, 92 64 L 128 64 C 142 64, 154 70, 158 84 L 178 148 C 183 166, 170 182, 150 182 L 70 182 C 50 182, 37 166, 42 148 Z" fill="url(#lavenderPlush)"/>
+
+    <g clip-path="url(#clipBodyPath)">
+      <!-- Top rolled clip-lip highlight -->
+      <rect x="52" y="64" width="116" height="16" rx="8" fill="#D5C2FF" opacity="0.5"/>
+      <!-- Bottom rolled clamp bar -->
+      <rect x="34" y="164" width="152" height="22" rx="10" fill="#5D35CF" opacity="0.45"/>
+      <!-- Plush felt texture -->
+      <rect x="36" y="62" width="148" height="122" fill="#FFFFFF" filter="url(#plushNoisePurple)"/>
+    </g>
+
+    <!-- Minimal expressive face (big playful oval eyes + cheerful tiny smile) -->
+    <g>
+      <ellipse cx="92" cy="120" rx="12" ry="16" fill="#FFFFFF"/>
+      <ellipse cx="128" cy="120" rx="12" ry="16" fill="#FFFFFF"/>
+      <ellipse cx="94" cy="122" rx="6.2" ry="9" fill="#161D2C"/>
+      <ellipse cx="126" cy="122" rx="6.2" ry="9" fill="#161D2C"/>
+      <circle cx="91.5" cy="117" r="2.3" fill="#FFFFFF"/>
+      <circle cx="123.5" cy="117" r="2.3" fill="#FFFFFF"/>
+      <!-- Little sparkle star sticker cheek -->
+      <path d="M148 92 L 151 98 L 157 100 L 151 102 L 148 108 L 145 102 L 139 100 L 145 98 Z" fill="#FFE680"/>
+      <!-- Happy curved smile -->
+      <path d="M104 146 Q 110 153 116 146" stroke="#37178F" stroke-width="3.4" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

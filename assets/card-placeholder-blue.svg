@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <pattern id="cb1" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#D7E6FF" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="#F5F9FF"/>
+  <rect width="640" height="360" fill="url(#cb1)"/>
+  <!-- Big flat cobalt color header pill -->
+  <rect x="42" y="34" width="244" height="34" rx="17" fill="#2B68F6"/>
+  <text x="164" y="56" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700" fill="#FFFFFF">FIG 01 · PROJECT PLACEHOLDER</text>
+
+  <!-- Chunky rounded blocks -->
+  <rect x="58" y="114" width="150" height="92" rx="22" fill="#DCE9FF" stroke="#2B68F6" stroke-width="3"/>
+  <rect x="245" y="114" width="150" height="92" rx="22" fill="#2B68F6"/>
+  <rect x="432" y="114" width="150" height="92" rx="22" fill="#FFF0C4" stroke="#FBB42A" stroke-width="3"/>
+
+  <text x="133" y="166" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700" fill="#1C4475">Input</text>
+  <text x="320" y="166" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700" fill="#FFFFFF">Core Block</text>
+  <text x="507" y="166" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700" fill="#8A5200">Output</text>
+
+  <path d="M214 160 H238 M401 160 H425" stroke="#2B68F6" stroke-width="4" stroke-linecap="round"/>
+  <text x="320" y="284" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#526580">Swap with screenshot or diagram</text>
+</svg>
